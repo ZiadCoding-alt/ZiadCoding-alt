@@ -1,113 +1,60 @@
-# 👋 Hey, I'm Ziad Mohamed!
+<a href='https://www.linkedin.com/in/rahul-jha98/'>\<img align='left' alt="linkedin" src="https\://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg" height='18px'/></a>
+<a href='https://twitter.com/jharahul98/'><img align='left' alt="twitter" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/twitter.svg" height='18px'/></a>
+<a href='https://www.kaggle.com/rahuljha98/'>\<img alt="kaggle" src="https\://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/kaggle.svg" height='18px'/></a>
 
-\<h3 align="center">   💻 Full Stack Web Developer | 🎥 YouTube Content Creator \</h3>
 
-\<p align="center">   Passionate about building modern websites, creating amazing web experiences, and sharing knowledge through content. \</p>
+I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, ML Engineer 🤖 or beginner level Designer 🎨) depending on what the project requires. I love exploring new tech stack 💻 and leveraging them to build cool stuffs 🛠️. 
+<br/>
+<br/>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_YOUTUBE_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
+  
+### 🧐 More About Me:
 
----
+- 🔭 &nbsp; I’m currently working on **youtube-audio-player**
+- 🤝 &nbsp; I’m looking to collaborate on [sheets-database]\([https://github.com/rahul-jha98/sheets-database](https://github.com/rahul-jha98/sheets-database))\
+- 🌱 &nbsp; I’m currently learning Typescript; 
+- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github]\([https://github.com/rahul-jha98?tab=repositories](https://github.com/rahul-jha98?tab=repositories))\
+- 🎨 &nbsp; Using [this svg]\([https://storyset.com/illustration/javascript-frameworks/amico](https://storyset.com/illustration/javascript-frameworks/amico)) and Figma I made 👉\
+- 💬 &nbsp; Ask me about anything tech related, I am happy to help;
+- 📫 &nbsp; Feel free to ping me on [LinkedIn]\(https\://[www.linkedin.com/in/rahul-jha98/)\\](http://www.linkedin.com/in/rahul-jha98/\)\\)\
+- 📝 &nbsp; Checkout my [resume]\([https://drive.google.com/file/d/1ZpR5pVBTnl_Qybq7GE3MGy1SB1JehVSE/view?usp=sharing](https://drive.google.com/file/d/1ZpR5pVBTnl_Qybq7GE3MGy1SB1JehVSE/view?usp=sharing))\
+- 📚 &nbsp; When I am free, I read fantasy and fiction novels. Checkout my [Goodreads]\(https\://[www.goodreads.com/rahul-jha98](http://www.goodreads.com/rahul-jha98)) to see the book I have read\
 
-## 🚀 About Me
+<br>
 
-\<img align="right" alt="Coding Animation" width="350" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+### 🔨 Languages and Tools:
+<a href="https://pytorch.org/" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/pytorch/pytorch.svg" alt="pytorch" height="42px"/> </a> 
+<a href="https://www.tensorflow.org" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/tensorflow/tensorflow.svg" alt="tensorflow" height="42px"/> </a> 
+<a href="https://www.python.org" target="_blank"><img align="left" alt="Python" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/python/python.svg"></a>
+<a href="https://developer.android.com" target="_blank"> <img align="left" alt="Android" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/android/android.svg"> </a>
+<a href="https://kotlinlang.org" target="_blank"><img align="left" alt="Kotlin" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/kotlin/kotlin.svg"></a>
+<a href="https://www.java.com" target="_blank"><img align="left" alt="Java" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/java/java.svg"></a>
+<a href="https://firebase.google.com/" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/firebase/firebase.svg" alt="firebase" height ="42px"/> </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img align="left" alt="JavaScript" height ="42px"  src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/javascript/javascript.svg"> </a>
+<a href="https://www.typescriptlang.org/" target="_blank"><img align="left" alt="Typescirpt" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/typescript/typescript.svg"></a>
+<a href="https://reactjs.org/" target="_blank"> <img align="left" alt="React" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/react/react.svg"></a>
+<a href="https://nodejs.org" target="_blank"><img align="left" alt="Node.js" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/node/node.svg"></a>
+<a href="https://git-scm.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" align="left" alt="git" height='42px'/> </a>
+<a href="https://www.figma.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/figma/figma.svg" alt="figma" height='42px'/> </a>
 
-- 👨‍💻 I'm **Ziad Mohamed**.
-- 🌐 I'm a **Front-End & Back-End Developer**.
-- 🎥 I'm also a **YouTube Content Creator**.
-- 💡 I love building websites and solving programming problems.
-- 📚 Always learning new technologies and improving my skills.
-- 🛠️ Interested in developing modern and responsive web applications.
-- 🤝 Open to collaborating on interesting projects.
-- 🎯 My goal is to become a better developer every day.
+<br>
 
-\<br clear="right"/>
 
----
+### 📊 Github Stats
+<a href='https://github.com/rahul-jha98/github-stats-transparent'>
+  
+![Stats Overview]\([https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/overview.svg](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/overview.svg))\
+![Most Used Languages]\([https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/languages.svg](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/languages.svg))\
 
-## 🛠️ Languages & Tools
+</a>
 
-### 💻 Front-End Development
+<br>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind)" /> \</p>
-
-### ⚙️ Back-End Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,php,python,mongodb,mysql,firebase](https://skillicons.dev/icons?i=nodejs,express,php,python,mongodb,mysql,firebase)" />
-\</p>
-
-### 🔧 Tools & Technologies
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm)" />
-\</p>
-
----
-
-## 🎥 YouTube Content Creator
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/YouTube-Content%20Creator-red?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-Content%20Creator-red?style=for-the-badge\&logo=youtube)" /> \</p>
-
-I also create content on YouTube, sharing my knowledge, experiences, and programming journey.
-
-- 🎬 Programming Tutorials
-- 💻 Web Development
-- 🚀 Tech Content
-- 📚 Learning & Sharing Knowledge
-
-\<p align="center">
-&#x20; \<a href="YOUR_YOUTUBE_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/Subscribe%20to%20My%20Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/Subscribe%20to%20My%20Channel-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 🐍 Contribution Graph
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="Snake animation" />
-\</p>
-
----
-
-## 🚀 My Projects
-
-\<p align="center">
-&#x20; Coming Soon... Stay Tuned! 🔥
-\</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="center">   \<a href="YOUR_LINKEDIN_LINK">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="YOUR_YOUTUBE_LINK">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube)" />   \</a>   \<a href="YOUR_FACEBOOK_LINK">     \<img src="[https://img.shields.io/badge/Facebook-Follow-blue?style=for-the-badge&logo=facebook](https://img.shields.io/badge/Facebook-Follow-blue?style=for-the-badge\&logo=facebook)" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; 💙 Thanks for visiting my profile!
-\</p>
-
-\<p align="center">
-&#x20; \<b>Keep Learning, Keep Building, Keep Growing! 🚀\</b>
-\</p>
+### 🛠️ My Projects
+<a href="https://rahul-jha98.github.io/Artistify.ai/" target="_blank"> <img alt="artistify" src="./projects/artistify.svg" height="68" align="left"> </a>
+<a href="https://rahul-jha98.github.io/sheets-database/" target="_blank"> <img alt="sheetsdatabase" src="./projects/sheetsdatabase.svg"  height="68" align="left"> </a>
+<a href="https://github.com/rahul-jha98/README_icons" target="_blank"> <img alt="readmeicons" src="./projects/readmeicons.svg" height="68" align="left"> </a>
+<a href="https://thepasswordkeeper.netlify.app/" target="_blank"> <img alt="passwordkeeper" src="./projects/passwordkeeper.svg" height="68" align="left"> </a>
+<a href="https://github.com/rahul-jha98/PasswordKeeper" target="_blank"> <img alt="oxytracker" src="./projects/oxytracker.svg" height="68" align="left"> </a>
+<a href="https://wavelengths.netlify.app/" target="_blank"> <img alt="wavelength" src="./projects/wavelength.svg" height="68" align="left"> </a>\
